@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Input Auto Select",
+  "version": "1.0.0",
+  "description": "Focuses the YouTube search input when the desktop homepage opens.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "YouTube Input Auto Select",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
